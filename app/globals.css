@@ -201,12 +201,54 @@ a {
   font-size: 0.94rem;
 }
 
+.command-card__backend {
+  display: grid;
+  gap: 0.5rem;
+  padding: 1rem;
+  border-radius: 1.25rem;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
 .status-dot {
   width: 0.55rem;
   height: 0.55rem;
   border-radius: 999px;
   background: #75e1b0;
   box-shadow: 0 0 0 0.35rem rgba(117, 225, 176, 0.16);
+}
+
+.backend-pill {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  min-height: 2rem;
+  padding: 0 0.75rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.backend-pill.is-live {
+  background: rgba(117, 225, 176, 0.14);
+  color: #9ef0c7;
+}
+
+.backend-pill.is-down {
+  background: rgba(255, 143, 143, 0.14);
+  color: #ffb0b0;
+}
+
+.backend-meta,
+.backend-message {
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.backend-meta {
+  word-break: break-all;
 }
 
 .command-card__grid {
